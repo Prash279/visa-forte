@@ -1,8 +1,14 @@
 {
   "source": "canada.ca",
   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/submit-profile/rounds-invitations.html",
-  "lastUpdated": "2026-10-29",
+  "lastUpdated": "2026-11-24",
   "draws": [
+    {
+      "date": "2026-11-23",
+      "type": "Provincial Nominee Program",
+      "cutoffScore": 673,
+      "invitationsIssued": 1999
+    },
     {
       "date": "2026-10-28",
       "type": "Transport Occupations, 2026-Version 2",
@@ -146,12 +152,6 @@
       "type": "Skilled Military Recruits, 2026-Version 1",
       "cutoffScore": 368,
       "invitationsIssued": 4
-    },
-    {
-      "date": "2026-07-22",
-      "type": "French-Language proficiency 2026-Version 2",
-      "cutoffScore": 399,
-      "invitationsIssued": 5000
     }
   ]
 }
