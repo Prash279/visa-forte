@@ -1,8 +1,14 @@
 {
   "source": "canada.ca",
   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/submit-profile/rounds-invitations.html",
-  "lastUpdated": "2026-11-27",
+  "lastUpdated": "2026-12-08",
   "draws": [
+    {
+      "date": "2026-12-07",
+      "type": "Provincial Nominee Program",
+      "cutoffScore": 688,
+      "invitationsIssued": 717
+    },
     {
       "date": "2026-11-26",
       "type": "STEM occupations, 2026-Version 3",
@@ -146,12 +152,6 @@
       "type": "French-Language proficiency 2026-Version 2",
       "cutoffScore": 391,
       "invitationsIssued": 5000
-    },
-    {
-      "date": "2026-08-05",
-      "type": "Canadian Experience Class",
-      "cutoffScore": 516,
-      "invitationsIssued": 3000
     }
   ]
 }
