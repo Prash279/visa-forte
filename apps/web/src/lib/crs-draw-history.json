@@ -1,8 +1,14 @@
 {
   "source": "canada.ca",
   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/submit-profile/rounds-invitations.html",
-  "lastUpdated": "2026-12-17",
+  "lastUpdated": "2026-12-18",
   "draws": [
+    {
+      "date": "2026-12-17",
+      "type": "Researchers with Canadian Work Experience, 2026-Version 2",
+      "cutoffScore": 518,
+      "invitationsIssued": 500
+    },
     {
       "date": "2026-12-16",
       "type": "French-Language proficiency 2026-Version 2",
@@ -146,12 +152,6 @@
       "type": "French-Language proficiency 2026-Version 2",
       "cutoffScore": 382,
       "invitationsIssued": 5000
-    },
-    {
-      "date": "2026-08-18",
-      "type": "Canadian Experience Class",
-      "cutoffScore": 523,
-      "invitationsIssued": 1000
     }
   ]
 }
